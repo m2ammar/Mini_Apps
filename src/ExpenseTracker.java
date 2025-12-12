@@ -4,7 +4,7 @@ public class ExpenseTracker {
     static double[] groceries = new double[100];// started from static so we can use these variable
     static double[] laundry = new double[100];//in method within a class without passing parameter in the method by just simply calling them
     static double[] electricity = new double[100];
-    static double[] miscellaneous = new double[100];
+    static  double[] miscellaneous = new double[100];
     static int count = 0;
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
