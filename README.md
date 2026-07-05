@@ -17,13 +17,13 @@ A menu-driven system for managing product inventory — add, update, search, del
 ### 3. Student Grading System
 Records student marks across five subjects (Math, Physics, Chemistry, English, Urdu), calculates totals/percentages, and assigns letter grades. Also includes a transcript generator and class-average calculator.
 
+**Features:** grade calculation logic (A*, A, B, C, D, Fail), individual transcript builder, class-wide subject averages, and JavaFX-compatible methods for GUI integration.
+
 **Note:** A JavaFX GUI version (`StudentGradingSystemFX.java`) was started to bring 
 this console app into a graphical interface, reusing the same backend logic 
 (`addStudentFromFX`, `getStudentNames`). It's functional for adding/viewing 
 students but not fully polished — left as-is to reflect ongoing progression 
 rather than perfection.
-
-**Features:** grade calculation logic (A*, A, B, C, D, Fail), individual transcript builder, class-wide subject averages, and JavaFX-compatible methods for GUI integration.
 
 ## Structure
 
